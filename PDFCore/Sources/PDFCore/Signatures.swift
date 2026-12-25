@@ -51,6 +51,8 @@ public struct SignatureInfo: Identifiable, Sendable {
     public var changesAfter: [RevisionChange] = []
     public var contents: Data
 
+    /// Offset where the signed part of the file ends.
+    var signedEnd: Int { byteRange.dropFirst(2).reduce(0, +) }
     /// Most reliable moment available: the timestamp first, then the claimed date.
     public var bestDate: Date? { timestamp?.date ?? signingTime ?? claimedDate?.date }
     public var signerName: String { signer?.commonName ?? name ?? L("Unknown signer") }
@@ -166,7 +168,7 @@ public enum Signatures {
             }
             out.append(s)
         }
-        return out.sorted { ($0.byteRange.dropFirst(2).reduce(0, +)) < ($1.byteRange.dropFirst(2).reduce(0, +)) }
+        return out.sorted { $0.signedEnd < $1.signedEnd }
     }
 
     /// The range must start at 0 and leave out exactly the hexadecimal signature string.

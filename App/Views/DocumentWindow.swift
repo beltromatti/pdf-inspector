@@ -9,7 +9,25 @@ struct DocumentWindow: View {
     init(url: URL) { _model = State(initialValue: DocumentModel(url: url)) }
 
     var body: some View {
-        @Bindable var model = model
+        content
+            .frame(minWidth: 820, minHeight: 540)
+            .navigationTitle(model.url.lastPathComponent)
+            .navigationSubtitle(model.phase == .ready ? subtitle : "")
+            .navigationDocument(model.url)
+            .focusedSceneValue(model)
+            .background(WindowDirtyFlag(dirty: model.isDirty))
+            .task {
+                if model.phase == .loading { await model.load() }
+                Router.shared.models[ObjectIdentifier(model)] = .init(model: model)
+            }
+            .dropDestination(for: URL.self) { urls, _ in
+                if model.pane == .attachments, model.phase == .ready { model.attach(urls) } else { Router.shared.open(urls) }
+                return true
+            }
+            .modifier(DocumentDialogs(model: model))
+    }
+
+    private var content: some View {
         Group {
             switch model.phase {
             case .loading: ProgressView().controlSize(.large).frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -25,41 +43,6 @@ struct DocumentWindow: View {
                 }
             case .ready: split
             }
-        }
-        .frame(minWidth: 820, minHeight: 540)
-        .navigationTitle(model.url.lastPathComponent)
-        .navigationSubtitle(model.phase == .ready ? subtitle : "")
-        .navigationDocument(model.url)
-        .focusedSceneValue(model)
-        .background(WindowDirtyFlag(dirty: model.isDirty))
-        .task {
-            if model.phase == .loading { await model.load() }
-            Router.shared.models[ObjectIdentifier(model)] = .init(model: model)
-        }
-        .dropDestination(for: URL.self) { urls, _ in
-            if model.pane == .attachments, model.phase == .ready { model.attach(urls) } else { Router.shared.open(urls) }
-            return true
-        }
-        .sheet(item: $model.signing) { SignSheet(model: model, request: $0) }
-        .alert(item: $model.problem) { Alert(title: Text($0.title), message: Text($0.message)) }
-        .confirmationDialog(
-            model.confirmation?.title ?? "",
-            isPresented: Binding {
-                model.confirmation != nil
-            } set: {
-                if !$0 { model.confirmation = nil }
-            }, presenting: model.confirmation
-        ) { c in
-            Button(c.action, role: c.destructive ? .destructive : nil, action: c.run)
-            Button("Cancel", role: .cancel) {}
-        } message: {
-            Text($0.message)
-        }
-        .dismissalConfirmationDialog("“\(model.url.lastPathComponent)” has unsaved changes", shouldPresent: model.isDirty) {
-            Button("Close Without Saving", role: .destructive) {}
-            Button("Cancel", role: .cancel) {}
-        } message: {
-            Text("If you close now, your changes will be lost.")
         }
     }
 
@@ -120,6 +103,40 @@ struct DocumentWindow: View {
             .transition(.opacity)
             .animation(.easeOut(duration: 0.16), value: model.pane)
         }
+    }
+}
+
+/// Signing sheet, alerts and confirmations attached to a document window.
+private struct DocumentDialogs: ViewModifier {
+    @Bindable var model: DocumentModel
+
+    private var isConfirming: Binding<Bool> {
+        Binding {
+            model.confirmation != nil
+        } set: {
+            if !$0 { model.confirmation = nil }
+        }
+    }
+
+    func body(content: Content) -> some View {
+        content
+            .sheet(item: $model.signing) { SignSheet(model: model, request: $0) }
+            .alert(item: $model.problem) { Alert(title: Text($0.title), message: Text($0.message)) }
+            .confirmationDialog(
+                model.confirmation?.title ?? "",
+                isPresented: isConfirming, presenting: model.confirmation
+            ) { c in
+                Button(c.action, role: c.destructive ? .destructive : nil, action: c.run)
+                Button("Cancel", role: .cancel) {}
+            } message: {
+                Text($0.message)
+            }
+            .dismissalConfirmationDialog("“\(model.url.lastPathComponent)” has unsaved changes", shouldPresent: model.isDirty) {
+                Button("Close Without Saving", role: .destructive) {}
+                Button("Cancel", role: .cancel) {}
+            } message: {
+                Text("If you close now, your changes will be lost.")
+            }
     }
 }
 

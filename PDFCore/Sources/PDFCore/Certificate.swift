@@ -110,8 +110,11 @@ public struct Certificate: Identifiable, Hashable, @unchecked Sendable {
         case "2.5.29.17": emails = v.children.filter { $0.tag == 0x81 }.compactMap(\.string)
         case "2.5.29.32": policies = v.children.compactMap { $0[0]?.oid }
         case "2.5.29.31":
-            crlURLs = v.children.flatMap { $0[0]?.children.flatMap { $0.children.flatMap { [$0] + $0.children } } ?? [] }
-                .compactMap(uri)
+            for point in v.children {
+                for name in point[0]?.children.flatMap(\.children) ?? [] {
+                    crlURLs += ([name] + name.children).compactMap(uri)
+                }
+            }
         case "1.3.6.1.5.5.7.1.1":
             for a in v.children {
                 if a[0]?.oid == "1.3.6.1.5.5.7.48.1" { ocspURL = uri(a[1]) }

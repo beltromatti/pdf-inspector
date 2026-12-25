@@ -155,26 +155,25 @@ struct DatesView: View {
     private var xmpDates: [DateNode] {
         var out: [DateNode] = []
         let std = [NS.xmp + "CreateDate", NS.xmp + "ModifyDate"]
-        func walk(_ n: XMPNode, _ path: [String]) {
-            if XMPSchema.isDate(n), !(path.isEmpty && std.contains(n.ns + n.name)) {
-                out.append(
-                    DateNode(
-                        id: n.id,
-                        label: XMPSchema.property(n.ns, n.name)?.label
-                            ?? (path.last.map { n.name == "when" || n.name == "li" ? $0 : "\($0) · \(n.name)" } ?? n.name),
-                        tag: n.qualifiedName))
+        func label(_ n: XMPNode, in parent: String?) -> String {
+            if let known = XMPSchema.property(n.ns, n.name)?.label { return known }
+            guard let parent else { return n.name }
+            return n.name == "when" || n.name == "li" ? parent : "\(parent) · \(n.name)"
+        }
+        func walk(_ n: XMPNode, _ parent: String?) {
+            if XMPSchema.isDate(n), parent != nil || !std.contains(n.ns + n.name) {
+                out.append(DateNode(id: n.id, label: label(n, in: parent), tag: n.qualifiedName))
             }
-            for (i, c) in (n.children ?? []).enumerated() {
-                walk(
-                    c,
-                    path + [
-                        n.name == "li"
-                            ? path.last ?? ""
-                            : (XMPSchema.property(n.ns, n.name)?.label ?? n.name) + (c.name == "li" ? " \(i + 1)" : "")
-                    ])
+            for (i, child) in (n.children ?? []).enumerated() {
+                if n.name == "li" {
+                    walk(child, parent ?? "")
+                    continue
+                }
+                let own = XMPSchema.property(n.ns, n.name)?.label ?? n.name
+                walk(child, child.name == "li" ? "\(own) \(i + 1)" : own)
             }
         }
-        model.doc.xmp?.nodes.forEach { walk($0, []) }
+        model.doc.xmp?.nodes.forEach { walk($0, nil) }
         return out
     }
 

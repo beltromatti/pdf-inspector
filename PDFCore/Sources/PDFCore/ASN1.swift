@@ -96,10 +96,7 @@ struct ASN1 {
     var bits: Data { content.dropFirst().sub(0, content.count) }
     var string: String? {
         switch tag {
-        case 0x1E:
-            let b = [UInt8](content)
-            return String(
-                decoding: stride(from: 0, to: b.count - 1, by: 2).map { UInt16(b[$0]) << 8 | UInt16(b[$0 + 1]) }, as: UTF16.self)
+        case 0x1E: return String(decoding: PDFText.utf16(content, bigEndian: true), as: UTF16.self)
         case 0x14: return String(data: content, encoding: .isoLatin1)
         default: return String(data: content, encoding: .utf8) ?? String(data: content, encoding: .isoLatin1)
         }

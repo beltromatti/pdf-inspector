@@ -144,13 +144,17 @@ struct PagesView: View {
     }
 
     private func mm(_ v: CGFloat) -> String { (Double(v) / 72 * 25.4).formatted(.number.precision(.fractionLength(0))) }
+
+    private static let papers: [(name: String, short: CGFloat, long: CGFloat)] = [
+        ("A3", 841.9, 1190.6), ("A4", 595.3, 841.9), ("A5", 419.5, 595.3), ("B5", 498.9, 708.7), ("Letter", 612, 792),
+        ("Legal", 612, 1008),
+    ]
+
     private func paper(_ s: CGSize) -> String? {
         let a = min(s.width, s.height)
         let b = max(s.width, s.height)
-        return [
-            ("A3", 841.9, 1190.6), ("A4", 595.3, 841.9), ("A5", 419.5, 595.3), ("Letter", 612, 792), ("Legal", 612, 1008),
-            ("B5", 498.9, 708.7),
-        ].first { abs($0.1 - a) < 3 && abs($0.2 - b) < 3 }?.0
+        let match = Self.papers.first { abs($0.short - a) < 3 && abs($0.long - b) < 3 }
+        return match?.name
     }
     private func rotate(_ s: Set<Int>, to v: Int) {
         let r = rows

@@ -79,8 +79,11 @@ public enum Revocation {
             throw PDFError.io(L("The OCSP server gave no usable response"))
         }
         // Signed by the issuer or by a responder it delegated
-        let extra = basic.children.first { $0.tag == 0xA0 }?[0]?.children.compactMap { Certificate($0.full) } ?? []
-        let responders = [issuer] + extra.filter { $0 == issuer || ($0.isSigned(by: issuer) && $0.canSignOCSP) }
+        var responders = [issuer]
+        if let embedded = basic.children.first(where: { $0.tag == 0xA0 }), let list = embedded[0] {
+            let certificates: [Certificate] = list.children.compactMap { Certificate($0.full) }
+            responders += certificates.filter { $0.isSigned(by: issuer) && $0.canSignOCSP }
+        }
         guard let alg = SignatureAlgorithm.parse(basic[1], fallback: nil), let sig = basic[2]?.bits,
             responders.contains(where: {
                 $0.publicKey.map { SignatureAlgorithm.verify($0, alg, digest: alg.1.digest(tbs.full), signature: sig) } ?? false

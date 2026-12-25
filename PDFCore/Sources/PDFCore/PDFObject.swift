@@ -182,10 +182,12 @@ public enum PDFText {
         return d
     }
 
-    private static func utf16(_ b: ArraySlice<UInt8>, bigEndian: Bool) -> [UInt16] {
-        let a = Array(b)
-        return stride(from: 0, to: a.count - 1, by: 2).map {
-            bigEndian ? UInt16(a[$0]) << 8 | UInt16(a[$0 + 1]) : UInt16(a[$0 + 1]) << 8 | UInt16(a[$0])
+    static func utf16(_ bytes: some Collection<UInt8>, bigEndian: Bool) -> [UInt16] {
+        let b = Array(bytes)
+        return stride(from: 0, to: b.count - 1, by: 2).map { (i: Int) -> UInt16 in
+            let first = UInt16(b[i])
+            let second = UInt16(b[i + 1])
+            return bigEndian ? first << 8 | second : second << 8 | first
         }
     }
 
