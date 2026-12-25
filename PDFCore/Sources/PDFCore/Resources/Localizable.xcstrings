@@ -1,0 +1,2246 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ responded with error %lld." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ha risposto con errore %lld."
+          }
+        }
+      }
+    },
+    "%@: certificate revoked" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: certificato revocato"
+          }
+        }
+      }
+    },
+    "%@: issuer not available" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: emittente non disponibile"
+          }
+        }
+      }
+    },
+    "%lld-bit RSA" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSA a %lld bit"
+          }
+        }
+      }
+    },
+    "128-bit AES" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AES a 128 bit"
+          }
+        }
+      }
+    },
+    "128-bit RC4" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RC4 a 128 bit"
+          }
+        }
+      }
+    },
+    "256-bit AES" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AES a 256 bit"
+          }
+        }
+      }
+    },
+    "40-bit RC4" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RC4 a 40 bit"
+          }
+        }
+      }
+    },
+    "Address" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indirizzo"
+          }
+        }
+      }
+    },
+    "Addresses of the sites the PDF was captured from." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indirizzi dei siti da cui è stato catturato il PDF."
+          }
+        }
+      }
+    },
+    "Adobe documents" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documenti Adobe"
+          }
+        }
+      }
+    },
+    "Alternative" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alternativa"
+          }
+        }
+      }
+    },
+    "Amendment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emendamento"
+          }
+        }
+      }
+    },
+    "Annotations on page %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annotazioni a pagina %lld"
+          }
+        }
+      }
+    },
+    "Append" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi in coda"
+          }
+        }
+      }
+    },
+    "Application" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applicazione"
+          }
+        }
+      }
+    },
+    "Attached files" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File allegati"
+          }
+        }
+      }
+    },
+    "Attributes of page %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attributi di pagina %lld"
+          }
+        }
+      }
+    },
+    "Attribution" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attribuzione"
+          }
+        }
+      }
+    },
+    "Attribution URL" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL di attribuzione"
+          }
+        }
+      }
+    },
+    "Author" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autore"
+          }
+        }
+      }
+    },
+    "Authors" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autori"
+          }
+        }
+      }
+    },
+    "Author’s position" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualifica dell'autore"
+          }
+        }
+      }
+    },
+    "Automatic" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatico"
+          }
+        }
+      }
+    },
+    "Base URL" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL di base"
+          }
+        }
+      }
+    },
+    "CRL signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma CRL"
+          }
+        }
+      }
+    },
+    "Camera model, location and author. Pixels do not change." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modello di fotocamera, posizione e autore. I pixel non cambiano."
+          }
+        }
+      }
+    },
+    "Caption writer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autore della didascalia"
+          }
+        }
+      }
+    },
+    "Catalog: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catalogo: %@"
+          }
+        }
+      }
+    },
+    "Category" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Categoria"
+          }
+        }
+      }
+    },
+    "Certificate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato"
+          }
+        }
+      }
+    },
+    "Certificate missing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato assente"
+          }
+        }
+      }
+    },
+    "Certificate signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma certificati"
+          }
+        }
+      }
+    },
+    "City" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Città"
+          }
+        }
+      }
+    },
+    "Code signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma codice"
+          }
+        }
+      }
+    },
+    "Comment authors and dates" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autori e date dei commenti"
+          }
+        }
+      }
+    },
+    "Comments" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commenti"
+          }
+        }
+      }
+    },
+    "Common name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome comune"
+          }
+        }
+      }
+    },
+    "Contributors" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collaboratori"
+          }
+        }
+      }
+    },
+    "Copyrighted" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protetto da copyright"
+          }
+        }
+      }
+    },
+    "Country" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paese"
+          }
+        }
+      }
+    },
+    "Cover date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data di copertina"
+          }
+        }
+      }
+    },
+    "Coverage" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copertura"
+          }
+        }
+      }
+    },
+    "Creation date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data di creazione"
+          }
+        }
+      }
+    },
+    "Credit" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riconoscimento"
+          }
+        }
+      }
+    },
+    "Custom Properties" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proprietà personalizzate"
+          }
+        }
+      }
+    },
+    "DN qualifier" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualificatore DN"
+          }
+        }
+      }
+    },
+    "Damaged PDF: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF danneggiato: %@"
+          }
+        }
+      }
+    },
+    "Data" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dati"
+          }
+        }
+      }
+    },
+    "Data encipherment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifratura dati"
+          }
+        }
+      }
+    },
+    "Date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data"
+          }
+        }
+      }
+    },
+    "Dates" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date"
+          }
+        }
+      }
+    },
+    "Decipher only" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo decifratura"
+          }
+        }
+      }
+    },
+    "Derived from" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derivato da"
+          }
+        }
+      }
+    },
+    "Description" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descrizione"
+          }
+        }
+      }
+    },
+    "Digital signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma digitale"
+          }
+        }
+      }
+    },
+    "Document ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID documento"
+          }
+        }
+      }
+    },
+    "Document signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma documenti"
+          }
+        }
+      }
+    },
+    "Domain" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dominio"
+          }
+        }
+      }
+    },
+    "EXIF, GPS and IPTC in JPEG photos" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EXIF, GPS e IPTC nelle foto JPEG"
+          }
+        }
+      }
+    },
+    "Elliptic curve " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Curva ellittica "
+          }
+        }
+      }
+    },
+    "Embedded thumbnails" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miniature incorporate"
+          }
+        }
+      }
+    },
+    "Encipher only" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo cifratura"
+          }
+        }
+      }
+    },
+    "Encrypted payload" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contenuto cifrato"
+          }
+        }
+      }
+    },
+    "Ending page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina finale"
+          }
+        }
+      }
+    },
+    "Every file embedded in the document." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutti i file incorporati nel documento."
+          }
+        }
+      }
+    },
+    "First page shown" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina iniziale"
+          }
+        }
+      }
+    },
+    "Fonts replaced" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Font sostituiti"
+          }
+        }
+      }
+    },
+    "Form data" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dati del modulo"
+          }
+        }
+      }
+    },
+    "Form fields" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campi modulo"
+          }
+        }
+      }
+    },
+    "Form filling and signatures only" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo compilazione moduli e firme"
+          }
+        }
+      }
+    },
+    "Format" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formato"
+          }
+        }
+      }
+    },
+    "Forms, signatures and comments" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moduli, firme e commenti"
+          }
+        }
+      }
+    },
+    "Headline" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titolo in evidenza"
+          }
+        }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cronologia"
+          }
+        }
+      }
+    },
+    "Identifier" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identificativo"
+          }
+        }
+      }
+    },
+    "Identifiers" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identificativi"
+          }
+        }
+      }
+    },
+    "Images replaced" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immagini sostituite"
+          }
+        }
+      }
+    },
+    "Info dictionary" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dizionario Info"
+          }
+        }
+      }
+    },
+    "Information left behind by Illustrator, InDesign, Word and similar apps." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informazioni lasciate da Illustrator, InDesign, Word e simili."
+          }
+        }
+      }
+    },
+    "Instance ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID istanza"
+          }
+        }
+      }
+    },
+    "Instructions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istruzioni"
+          }
+        }
+      }
+    },
+    "Interactive form" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modulo interattivo"
+          }
+        }
+      }
+    },
+    "Invalid XML: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XML non valido: %@"
+          }
+        }
+      }
+    },
+    "Invalid response from the timestamp server." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risposta non valida dal server di marcatura."
+          }
+        }
+      }
+    },
+    "JavaScript and automatic actions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JavaScript e azioni automatiche"
+          }
+        }
+      }
+    },
+    "Job title" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualifica"
+          }
+        }
+      }
+    },
+    "Key agreement" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accordo chiavi"
+          }
+        }
+      }
+    },
+    "Key encipherment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifratura chiavi"
+          }
+        }
+      }
+    },
+    "Keywords" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parole chiave"
+          }
+        }
+      }
+    },
+    "Label" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etichetta"
+          }
+        }
+      }
+    },
+    "Languages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lingue"
+          }
+        }
+      }
+    },
+    "Level" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Livello"
+          }
+        }
+      }
+    },
+    "License" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licenza"
+          }
+        }
+      }
+    },
+    "Locality" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Località"
+          }
+        }
+      }
+    },
+    "Long-term validation data" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dati di validazione a lungo termine"
+          }
+        }
+      }
+    },
+    "Media Management" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestione risorse"
+          }
+        }
+      }
+    },
+    "Metadata date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data dei metadati"
+          }
+        }
+      }
+    },
+    "Microsoft document signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma documenti Microsoft"
+          }
+        }
+      }
+    },
+    "Modification date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data di modifica"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome"
+          }
+        }
+      }
+    },
+    "New signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuova firma"
+          }
+        }
+      }
+    },
+    "Nickname" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome breve"
+          }
+        }
+      }
+    },
+    "No changes allowed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna modifica consentita"
+          }
+        }
+      }
+    },
+    "No validity evidence is available." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna prova di validità disponibile."
+          }
+        }
+      }
+    },
+    "Non-repudiation" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non ripudio"
+          }
+        }
+      }
+    },
+    "Number" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numero"
+          }
+        }
+      }
+    },
+    "OCSP signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma OCSP"
+          }
+        }
+      }
+    },
+    "Organization" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organizzazione"
+          }
+        }
+      }
+    },
+    "Organization ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID organizzazione"
+          }
+        }
+      }
+    },
+    "Organizational unit" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unità organizzativa"
+          }
+        }
+      }
+    },
+    "Original document ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID documento originale"
+          }
+        }
+      }
+    },
+    "Other objects" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altri oggetti"
+          }
+        }
+      }
+    },
+    "Owners" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titolari"
+          }
+        }
+      }
+    },
+    "PDF producer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Produttore PDF"
+          }
+        }
+      }
+    },
+    "PDF value" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valore PDF"
+          }
+        }
+      }
+    },
+    "PDF version" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versione PDF"
+          }
+        }
+      }
+    },
+    "PDF/A Conformance" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conformità PDF/A"
+          }
+        }
+      }
+    },
+    "PDF/UA Conformance" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conformità PDF/UA"
+          }
+        }
+      }
+    },
+    "PDF/X Conformance" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conformità PDF/X"
+          }
+        }
+      }
+    },
+    "PDF/X version" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versione PDF/X"
+          }
+        }
+      }
+    },
+    "Page %lld: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina %lld: %@"
+          }
+        }
+      }
+    },
+    "Page content rewritten" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contenuto di pagina riscritto"
+          }
+        }
+      }
+    },
+    "Page count: from %lld to %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numero di pagine: da %lld a %lld"
+          }
+        }
+      }
+    },
+    "Page, image and font metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metadati di pagine, immagini e font"
+          }
+        }
+      }
+    },
+    "Part" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parte"
+          }
+        }
+      }
+    },
+    "Prefix only" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo prefisso"
+          }
+        }
+      }
+    },
+    "Previews that may show outdated versions of the pages." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anteprime che possono mostrare versioni superate delle pagine."
+          }
+        }
+      }
+    },
+    "Private application data" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dati privati delle applicazioni"
+          }
+        }
+      }
+    },
+    "Pseudonym" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pseudonimo"
+          }
+        }
+      }
+    },
+    "Publication" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pubblicazione"
+          }
+        }
+      }
+    },
+    "Publishers" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editori"
+          }
+        }
+      }
+    },
+    "Qualified provider" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prestatore qualificato"
+          }
+        }
+      }
+    },
+    "RSA with SHA-1" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSA con SHA-1"
+          }
+        }
+      }
+    },
+    "Rating" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valutazione"
+          }
+        }
+      }
+    },
+    "Relations" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relazioni"
+          }
+        }
+      }
+    },
+    "Rendition class" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Classe di resa"
+          }
+        }
+      }
+    },
+    "Revision" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisione"
+          }
+        }
+      }
+    },
+    "Rewrite" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riscrivi tutto"
+          }
+        }
+      }
+    },
+    "Rights" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diritti"
+          }
+        }
+      }
+    },
+    "Rights web page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina web dei diritti"
+          }
+        }
+      }
+    },
+    "Scripts that run on opening, on pages or in forms." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Script eseguiti all'apertura, sulle pagine o nei moduli."
+          }
+        }
+      }
+    },
+    "Serial number" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numero di serie"
+          }
+        }
+      }
+    },
+    "Signature field" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campo firma"
+          }
+        }
+      }
+    },
+    "Signer certificate missing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato del firmatario assente"
+          }
+        }
+      }
+    },
+    "Signing failed: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma non riuscita: %@"
+          }
+        }
+      }
+    },
+    "Source" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorgente"
+          }
+        }
+      }
+    },
+    "State or province" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provincia"
+          }
+        }
+      }
+    },
+    "Subject" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggetto"
+          }
+        }
+      }
+    },
+    "Supplement" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supplemento"
+          }
+        }
+      }
+    },
+    "Surname" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cognome"
+          }
+        }
+      }
+    },
+    "Syntax error: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Errore di sintassi: %@"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Testo"
+          }
+        }
+      }
+    },
+    "The OCSP response is about a different certificate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La risposta OCSP riguarda un altro certificato"
+          }
+        }
+      }
+    },
+    "The OCSP response is not properly signed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La risposta OCSP non è firmata correttamente"
+          }
+        }
+      }
+    },
+    "The OCSP server does not know this certificate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato sconosciuto al server OCSP"
+          }
+        }
+      }
+    },
+    "The OCSP server gave no usable response" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il server OCSP non ha fornito una risposta utile"
+          }
+        }
+      }
+    },
+    "The attribute “%@” could not be changed: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attributo «%@» non modificabile: %@"
+          }
+        }
+      }
+    },
+    "The certificate could not be created: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creazione del certificato non riuscita: %@"
+          }
+        }
+      }
+    },
+    "The certificate could not be saved to the keychain: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il certificato non è stato salvato nel portachiavi: %@"
+          }
+        }
+      }
+    },
+    "The certificate does not say where to check for revocation" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il certificato non indica dove verificare la revoca"
+          }
+        }
+      }
+    },
+    "The document contains no signatures." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il documento non contiene firme."
+          }
+        }
+      }
+    },
+    "The document has no pages." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il documento non ha pagine."
+          }
+        }
+      }
+    },
+    "The document is password protected." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il documento è protetto da password."
+          }
+        }
+      }
+    },
+    "The file does not contain a private key with a certificate." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file non contiene una chiave privata con certificato."
+          }
+        }
+      }
+    },
+    "The file is not a PDF." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file non è un PDF."
+          }
+        }
+      }
+    },
+    "The file is not a valid signed envelope." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file non è una busta firmata valida."
+          }
+        }
+      }
+    },
+    "The generated certificate is not valid." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il certificato generato non è valido."
+          }
+        }
+      }
+    },
+    "The key could not be created: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creazione della chiave non riuscita: %@"
+          }
+        }
+      }
+    },
+    "The key does not support signing with %@." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La chiave non supporta la firma con %@."
+          }
+        }
+      }
+    },
+    "The public key could not be read." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile leggere la chiave pubblica."
+          }
+        }
+      }
+    },
+    "The revocation list is unreadable or not signed by the issuer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La lista di revoca non è leggibile o non è firmata dall'emittente"
+          }
+        }
+      }
+    },
+    "The server" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il server"
+          }
+        }
+      }
+    },
+    "The server refused the timestamp request (status %lld)." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il server ha rifiutato la marca temporale (stato %lld)."
+          }
+        }
+      }
+    },
+    "The signature could not be drawn." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile disegnare la firma."
+          }
+        }
+      }
+    },
+    "The signature could not be written." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrittura della firma non riuscita."
+          }
+        }
+      }
+    },
+    "The signature is larger than the space reserved for it." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La firma è più grande dello spazio riservato."
+          }
+        }
+      }
+    },
+    "The timestamp received is not valid." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La marca temporale ricevuta non è valida."
+          }
+        }
+      }
+    },
+    "Timestamp" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marca temporale"
+          }
+        }
+      }
+    },
+    "Timestamp certificate missing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato della marca assente"
+          }
+        }
+      }
+    },
+    "Title" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titolo"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo"
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sconosciuto"
+          }
+        }
+      }
+    },
+    "Unknown hash" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hash sconosciuto"
+          }
+        }
+      }
+    },
+    "Unknown hash algorithm" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algoritmo di hash sconosciuto"
+          }
+        }
+      }
+    },
+    "Unknown signature algorithm" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algoritmo di firma sconosciuto"
+          }
+        }
+      }
+    },
+    "Unknown signer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firmatario sconosciuto"
+          }
+        }
+      }
+    },
+    "Unreadable certificate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato non leggibile"
+          }
+        }
+      }
+    },
+    "Unreadable file: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File non leggibile: %@"
+          }
+        }
+      }
+    },
+    "Unreadable signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma illeggibile"
+          }
+        }
+      }
+    },
+    "Unspecified" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non specificata"
+          }
+        }
+      }
+    },
+    "Unsupported encryption: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifratura non supportata: %@"
+          }
+        }
+      }
+    },
+    "Untitled" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senza nome"
+          }
+        }
+      }
+    },
+    "Usage terms" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Condizioni d'uso"
+          }
+        }
+      }
+    },
+    "User ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID utente"
+          }
+        }
+      }
+    },
+    "Version ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID di questa versione"
+          }
+        }
+      }
+    },
+    "Web origin of pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Origine web delle pagine"
+          }
+        }
+      }
+    },
+    "Who commented and when." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome di chi ha commentato e quando."
+          }
+        }
+      }
+    },
+    "Wrong certificate password." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password del certificato errata."
+          }
+        }
+      }
+    },
+    "XMP metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metadati XMP"
+          }
+        }
+      }
+    },
+    "XMP packets hidden inside individual objects." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pacchetti XMP nascosti dentro i singoli oggetti."
+          }
+        }
+      }
+    },
+    "attachment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "allegato"
+          }
+        }
+      }
+    },
+    "empty XMP" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XMP vuoto"
+          }
+        }
+      }
+    },
+    "error %d" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "errore %d"
+          }
+        }
+      }
+    },
+    "extra text after the object" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "testo in eccesso dopo l'oggetto"
+          }
+        }
+      }
+    },
+    "incomplete encryption dictionary" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dizionario di cifratura incompleto"
+          }
+        }
+      }
+    },
+    "macOS does not recognize the authority “%@”" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'autorità «%@» non è tra quelle riconosciute da macOS"
+          }
+        }
+      }
+    },
+    "missing catalog" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "catalogo assente"
+          }
+        }
+      }
+    },
+    "missing rdf:RDF element" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "elemento rdf:RDF assente"
+          }
+        }
+      }
+    },
+    "missing startxref" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "startxref assente"
+          }
+        }
+      }
+    },
+    "missing xref" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "xref assente"
+          }
+        }
+      }
+    },
+    "nesting too deep" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "annidamento eccessivo"
+          }
+        }
+      }
+    },
+    "the document catalog could not be found" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "impossibile trovare il catalogo del documento"
+          }
+        }
+      }
+    },
+    "unexpected character at offset %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "carattere inatteso alla posizione %lld"
+          }
+        }
+      }
+    },
+    "unexpected end of input" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fine inattesa"
+          }
+        }
+      }
+    },
+    "unexpected keyword “%@”" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "parola chiave inattesa «%@»"
+          }
+        }
+      }
+    },
+    "unknown" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sconosciuta"
+          }
+        }
+      }
+    },
+    "unreadable trailer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "trailer illeggibile"
+          }
+        }
+      }
+    },
+    "unreadable xref entry" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "voce xref illeggibile"
+          }
+        }
+      }
+    },
+    "unreadable xref stream" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "stream xref illeggibile"
+          }
+        }
+      }
+    },
+    "unreadable xref table" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tabella xref illeggibile"
+          }
+        }
+      }
+    },
+    "unterminated array" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "array non chiuso"
+          }
+        }
+      }
+    },
+    "unterminated dictionary" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dizionario non chiuso"
+          }
+        }
+      }
+    },
+    "xref offset outside the file" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "offset xref fuori dal file"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

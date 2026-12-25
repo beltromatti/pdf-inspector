@@ -1,0 +1,6389 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+      "shouldTranslate" : false
+    },
+    "\n\n… %@ more" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\n… altri %@"
+          }
+        }
+      }
+    },
+    " " : {
+      "shouldTranslate" : false
+    },
+    " (outdated)" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " (superata)"
+          }
+        }
+      }
+    },
+    " and %lld more" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " e altri %lld"
+          }
+        }
+      }
+    },
+    " on %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " il %@"
+          }
+        }
+      }
+    },
+    " · invisible" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · invisibile"
+          }
+        }
+      }
+    },
+    " · page %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · pagina %lld"
+          }
+        }
+      }
+    },
+    "%@ (%@ bytes)" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (%@ byte)"
+          }
+        }
+      }
+    },
+    "%@ is easy to break." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ si viola facilmente."
+          }
+        }
+      }
+    },
+    "%@:%@" : {
+      "shouldTranslate" : false
+    },
+    "%lld" : {
+      "shouldTranslate" : false
+    },
+    "%lld Selected" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld selezionate"
+          }
+        }
+      }
+    },
+    "%lld changes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld modifiche"
+          }
+        }
+      }
+    },
+    "%lld documents have unsaved changes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld documenti hanno modifiche non salvate"
+          }
+        }
+      }
+    },
+    "%lld fields" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld campi"
+          }
+        }
+      }
+    },
+    "%lld files" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld file"
+          }
+        }
+      }
+    },
+    "%lld images keep EXIF data, possibly including location." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld immagini conservano EXIF, forse anche la posizione."
+          }
+        }
+      }
+    },
+    "%lld objects" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld oggetti"
+          }
+        }
+      }
+    },
+    "%lld other fields" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld altri campi"
+          }
+        }
+      }
+    },
+    "%lld pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld pagine"
+          }
+        }
+      }
+    },
+    "%lld properties" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld proprietà"
+          }
+        }
+      }
+    },
+    "%lld ranges" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld intervalli"
+          }
+        }
+      }
+    },
+    "%lld recoverable from the file" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld recuperabili dal file"
+          }
+        }
+      }
+    },
+    "%lld rewritten" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld riscritti"
+          }
+        }
+      }
+    },
+    "%lld signatures" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld firme"
+          }
+        }
+      }
+    },
+    "%lld°" : {
+      "shouldTranslate" : false
+    },
+    ".p7m Envelope" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busta .p7m"
+          }
+        }
+      }
+    },
+    "1 change" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 modifica"
+          }
+        }
+      }
+    },
+    "1 page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 pagina"
+          }
+        }
+      }
+    },
+    "3072-bit RSA" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RSA a 3072 bit"
+          }
+        }
+      }
+    },
+    ": Info and XMP hold different values." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ": Info e XMP riportano valori diversi."
+          }
+        }
+      }
+    },
+    "A PDF reader may run %lld scripts." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld script possono essere eseguiti dal lettore."
+          }
+        }
+      }
+    },
+    "A PDF reader may run one script." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uno script può essere eseguito dal lettore."
+          }
+        }
+      }
+    },
+    "A signature is not valid" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Una firma non è valida"
+          }
+        }
+      }
+    },
+    "A third party attests the time. Only a hash is sent." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un ente terzo attesta l'ora. Gli viene inviata solo un'impronta."
+          }
+        }
+      }
+    },
+    "Abnormal coverage" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copertura anomala"
+          }
+        }
+      }
+    },
+    "Acceptance of terms" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accettazione delle condizioni"
+          }
+        }
+      }
+    },
+    "Accessible" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibile"
+          }
+        }
+      }
+    },
+    "Action" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azione"
+          }
+        }
+      }
+    },
+    "Actions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azioni"
+          }
+        }
+      }
+    },
+    "Actual size" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dimensioni reali"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi"
+          }
+        }
+      }
+    },
+    "Add %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi %@"
+          }
+        }
+      }
+    },
+    "Add Attachment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi allegato"
+          }
+        }
+      }
+    },
+    "Add Field" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi campo"
+          }
+        }
+      }
+    },
+    "Add Item" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi elemento"
+          }
+        }
+      }
+    },
+    "Add Long-Term Validation" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi validazione a lungo termine"
+          }
+        }
+      }
+    },
+    "Add Property" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi proprietà"
+          }
+        }
+      }
+    },
+    "Add Range" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi intervallo"
+          }
+        }
+      }
+    },
+    "Add Translation" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi traduzione"
+          }
+        }
+      }
+    },
+    "Add address" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi indirizzo"
+          }
+        }
+      }
+    },
+    "Add comments" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commentare"
+          }
+        }
+      }
+    },
+    "Add keyword" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi parola chiave"
+          }
+        }
+      }
+    },
+    "Add tag" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi tag"
+          }
+        }
+      }
+    },
+    "Added after signing: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiunto dopo la firma: %@"
+          }
+        }
+      }
+    },
+    "Added to folder" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiunto alla cartella"
+          }
+        }
+      }
+    },
+    "Advanced" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avanzate"
+          }
+        }
+      }
+    },
+    "After signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dopo la firma"
+          }
+        }
+      }
+    },
+    "Algorithm" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algoritmo"
+          }
+        }
+      }
+    },
+    "Align" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allinea"
+          }
+        }
+      }
+    },
+    "Align Metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allinea metadati"
+          }
+        }
+      }
+    },
+    "All Objects" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutti gli oggetti"
+          }
+        }
+      }
+    },
+    "All Pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutte le pagine"
+          }
+        }
+      }
+    },
+    "Already Clean" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulito"
+          }
+        }
+      }
+    },
+    "Amount" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quantità"
+          }
+        }
+      }
+    },
+    "Analyzing…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analisi in corso…"
+          }
+        }
+      }
+    },
+    "Another app modified it after you opened it. Saving will overwrite those changes." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un'altra applicazione lo ha modificato dopo l'apertura. Salvando sostituirai quelle modifiche."
+          }
+        }
+      }
+    },
+    "Anyone can open and modify this document." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiunque può aprire e modificare il documento."
+          }
+        }
+      }
+    },
+    "App that created the original" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programma che ha creato l'originale"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aspetto"
+          }
+        }
+      }
+    },
+    "Application" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applicazione"
+          }
+        }
+      }
+    },
+    "Apply" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applica"
+          }
+        }
+      }
+    },
+    "Apply Everywhere" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applica ovunque"
+          }
+        }
+      }
+    },
+    "Apply Timestamp…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applica marca temporale…"
+          }
+        }
+      }
+    },
+    "Apply to all pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applica a tutte le pagine"
+          }
+        }
+      }
+    },
+    "Approval" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Approvazione"
+          }
+        }
+      }
+    },
+    "Array · %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista · %lld"
+          }
+        }
+      }
+    },
+    "Art" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grafica"
+          }
+        }
+      }
+    },
+    "Assurance" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garanzie"
+          }
+        }
+      }
+    },
+    "At a Glance" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scheda"
+          }
+        }
+      }
+    },
+    "Attach %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allega %@"
+          }
+        }
+      }
+    },
+    "Attach %lld files" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allega %lld file"
+          }
+        }
+      }
+    },
+    "Attachment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allegato"
+          }
+        }
+      }
+    },
+    "Attachment Date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data allegato"
+          }
+        }
+      }
+    },
+    "Attachment Description" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descrizione allegato"
+          }
+        }
+      }
+    },
+    "Attachment Name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome allegato"
+          }
+        }
+      }
+    },
+    "Attachment Relationship" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relazione allegato"
+          }
+        }
+      }
+    },
+    "Attachment Type" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo allegato"
+          }
+        }
+      }
+    },
+    "Attachments" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allegati"
+          }
+        }
+      }
+    },
+    "Attested by %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attestata da %@"
+          }
+        }
+      }
+    },
+    "Attribute" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attributo"
+          }
+        }
+      }
+    },
+    "Authority listed in the EU trusted lists: %@." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorità presente negli elenchi di fiducia UE: %@."
+          }
+        }
+      }
+    },
+    "Automatic action" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azione automatica"
+          }
+        }
+      }
+    },
+    "Automatic appends to signed documents and rewrites the others, erasing old values." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatico accoda sui documenti firmati e riscrive gli altri, eliminando i vecchi valori."
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indietro"
+          }
+        }
+      }
+    },
+    "Base URL" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL di base"
+          }
+        }
+      }
+    },
+    "Base URL for links" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL di base per i link"
+          }
+        }
+      }
+    },
+    "Before You Share" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prima di condividere"
+          }
+        }
+      }
+    },
+    "Bleed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbondanza"
+          }
+        }
+      }
+    },
+    "Bookmarks" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segnalibri"
+          }
+        }
+      }
+    },
+    "Boxes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riquadri"
+          }
+        }
+      }
+    },
+    "Boxes on Page %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riquadri di pagina %lld"
+          }
+        }
+      }
+    },
+    "Byte range" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervallo"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla"
+          }
+        }
+      }
+    },
+    "Cannot be verified" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non verificabile"
+          }
+        }
+      }
+    },
+    "Catalog" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catalogo"
+          }
+        }
+      }
+    },
+    "Center the window" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Centra la finestra"
+          }
+        }
+      }
+    },
+    "Certificate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato"
+          }
+        }
+      }
+    },
+    "Certificate (PEM)…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato (PEM)…"
+          }
+        }
+      }
+    },
+    "Certificate Password" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password del certificato"
+          }
+        }
+      }
+    },
+    "Certificate and Details" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato e dettagli"
+          }
+        }
+      }
+    },
+    "Certificate chain" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catena di certificazione"
+          }
+        }
+      }
+    },
+    "Certified Document" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documento certificato"
+          }
+        }
+      }
+    },
+    "Certified: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certificato: %@"
+          }
+        }
+      }
+    },
+    "Change Time Zone, Keep Clock Time" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambia fuso, stessa ora"
+          }
+        }
+      }
+    },
+    "Change Time Zone, Keep Instant" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambia fuso, stesso istante"
+          }
+        }
+      }
+    },
+    "Change password and permissions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambia password e permessi"
+          }
+        }
+      }
+    },
+    "Changed parts" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parti cambiate"
+          }
+        }
+      }
+    },
+    "Changes will be appended. Signatures and previous versions stay intact." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verranno aggiunte in coda: firme e versioni precedenti restano intatte."
+          }
+        }
+      }
+    },
+    "Check revocation and the EU trusted lists" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controlla la revoca e gli elenchi di fiducia europei"
+          }
+        }
+      }
+    },
+    "Check the EU trusted lists" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consulta gli elenchi di fiducia europei"
+          }
+        }
+      }
+    },
+    "Checksums" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impronte"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli"
+          }
+        }
+      }
+    },
+    "Choose Another File…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un altro file…"
+          }
+        }
+      }
+    },
+    "Choose Files…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli file…"
+          }
+        }
+      }
+    },
+    "Choose a File…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un file…"
+          }
+        }
+      }
+    },
+    "Choose a PDF or XMP file to copy metadata from" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un PDF o un file XMP da cui copiare i metadati"
+          }
+        }
+      }
+    },
+    "Choose a certificate with a private key" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un certificato con chiave privata"
+          }
+        }
+      }
+    },
+    "Choose an Object" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un oggetto"
+          }
+        }
+      }
+    },
+    "Choose an image, ideally a transparent PNG" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un'immagine, meglio se PNG trasparente"
+          }
+        }
+      }
+    },
+    "Choose one or more PDFs" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli uno o più PDF"
+          }
+        }
+      }
+    },
+    "Choose the files to attach" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli i file da allegare"
+          }
+        }
+      }
+    },
+    "Choose what to strip. The pages keep looking the same." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli cosa togliere. Le pagine non cambiano aspetto."
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli…"
+          }
+        }
+      }
+    },
+    "Claimed by the signer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dichiarata dal firmatario"
+          }
+        }
+      }
+    },
+    "Clean" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulisci"
+          }
+        }
+      }
+    },
+    "Cleanup" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulizia"
+          }
+        }
+      }
+    },
+    "Clear Menu" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svuota menu"
+          }
+        }
+      }
+    },
+    "Close Without Saving" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiudi senza salvare"
+          }
+        }
+      }
+    },
+    "Collecting validity evidence…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raccolta delle prove di validità…"
+          }
+        }
+      }
+    },
+    "Color profile" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profilo colore"
+          }
+        }
+      }
+    },
+    "Comment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commento"
+          }
+        }
+      }
+    },
+    "Comments" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commenti"
+          }
+        }
+      }
+    },
+    "Computing…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calcolo…"
+          }
+        }
+      }
+    },
+    "Contact" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contatto"
+          }
+        }
+      }
+    },
+    "Contains JavaScript" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contiene JavaScript"
+          }
+        }
+      }
+    },
+    "Contains user properties" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contiene proprietà utente"
+          }
+        }
+      }
+    },
+    "Content" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contenuto"
+          }
+        }
+      }
+    },
+    "Content changed after signing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contenuto cambiato dopo la firma"
+          }
+        }
+      }
+    },
+    "Continuous scroll" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scorrimento continuo"
+          }
+        }
+      }
+    },
+    "Copies" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia"
+          }
+        }
+      }
+    },
+    "Copy From" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia da"
+          }
+        }
+      }
+    },
+    "Copy Info to XMP" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia Info in XMP"
+          }
+        }
+      }
+    },
+    "Copy XMP to Info" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia XMP in Info"
+          }
+        }
+      }
+    },
+    "Copy text and images" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiare testo e immagini"
+          }
+        }
+      }
+    },
+    "Country" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paese"
+          }
+        }
+      }
+    },
+    "Covers the whole document" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copre l'intero documento"
+          }
+        }
+      }
+    },
+    "Create" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea"
+          }
+        }
+      }
+    },
+    "Create New…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea nuovo…"
+          }
+        }
+      }
+    },
+    "Create XMP" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea XMP"
+          }
+        }
+      }
+    },
+    "Create from Existing Metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea dai metadati esistenti"
+          }
+        }
+      }
+    },
+    "Created" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creazione"
+          }
+        }
+      }
+    },
+    "Crop" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ritaglio"
+          }
+        }
+      }
+    },
+    "Current" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attuale"
+          }
+        }
+      }
+    },
+    "Current Permissions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permessi attuali"
+          }
+        }
+      }
+    },
+    "Custom Fields" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campi personalizzati"
+          }
+        }
+      }
+    },
+    "Custom Property…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proprietà personalizzata…"
+          }
+        }
+      }
+    },
+    "Custom claimed date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data dichiarata personalizzata"
+          }
+        }
+      }
+    },
+    "Damaged file, recovered" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File danneggiato, ma recuperato"
+          }
+        }
+      }
+    },
+    "Data in a compressed image format (%@). Use Export to save it." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dati in un formato d'immagine compresso (%@). Usa Esporta per salvarli."
+          }
+        }
+      }
+    },
+    "Date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data"
+          }
+        }
+      }
+    },
+    "Dates" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date"
+          }
+        }
+      }
+    },
+    "Declares accessible structure (Tagged PDF)" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dichiara la struttura accessibile (Tagged PDF)"
+          }
+        }
+      }
+    },
+    "Default" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Predefinita"
+          }
+        }
+      }
+    },
+    "Description" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descrizione"
+          }
+        }
+      }
+    },
+    "Dictionary" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dizionario"
+          }
+        }
+      }
+    },
+    "Dictionary · " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dizionario · "
+          }
+        }
+      }
+    },
+    "Different values" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valori diversi"
+          }
+        }
+      }
+    },
+    "Digital Signatures" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firme digitali"
+          }
+        }
+      }
+    },
+    "Digitally signed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firmato digitalmente"
+          }
+        }
+      }
+    },
+    "Document" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documento"
+          }
+        }
+      }
+    },
+    "Document ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID documento"
+          }
+        }
+      }
+    },
+    "Document altered" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documento alterato"
+          }
+        }
+      }
+    },
+    "Document created" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creazione del documento"
+          }
+        }
+      }
+    },
+    "Document modified" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica del documento"
+          }
+        }
+      }
+    },
+    "Document only" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo il documento"
+          }
+        }
+      }
+    },
+    "Document title" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titolo del documento"
+          }
+        }
+      }
+    },
+    "Download address and quarantine" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indirizzo di download e quarantena"
+          }
+        }
+      }
+    },
+    "Downloads the official EU lists when you open a signed document." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scarica le liste ufficiali UE quando apri un documento firmato."
+          }
+        }
+      }
+    },
+    "Drag the stamp anywhere. Use the corner to resize it." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trascina il riquadro dove vuoi. Usa l'angolo per ridimensionarlo."
+          }
+        }
+      }
+    },
+    "Drop a PDF or a .p7m file" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trascina un PDF o un file .p7m"
+          }
+        }
+      }
+    },
+    "Drop any file here to embed it in the PDF." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trascina qui qualsiasi file per incorporarlo nel PDF."
+          }
+        }
+      }
+    },
+    "Drop it right here" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lascialo pure qui"
+          }
+        }
+      }
+    },
+    "Duplex" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fronte-retro"
+          }
+        }
+      }
+    },
+    "EU Trusted Lists Unreachable" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elenchi europei non raggiungibili"
+          }
+        }
+      }
+    },
+    "Edit XML" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica XML"
+          }
+        }
+      }
+    },
+    "Edits take effect when you apply them." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le modifiche diventano effettive quando le applichi."
+          }
+        }
+      }
+    },
+    "Edit…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica…"
+          }
+        }
+      }
+    },
+    "Email" : {
+      "shouldTranslate" : false
+    },
+    "Empty" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuoto"
+          }
+        }
+      }
+    },
+    "Encrypt metadata too" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifra anche i metadati"
+          }
+        }
+      }
+    },
+    "Encrypted" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifrato"
+          }
+        }
+      }
+    },
+    "Encryption" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifratura"
+          }
+        }
+      }
+    },
+    "Enter the user or owner password." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci la password utente o quella del proprietario."
+          }
+        }
+      }
+    },
+    "Envelope created" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busta creata"
+          }
+        }
+      }
+    },
+    "Erased on save" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminate al salvataggio"
+          }
+        }
+      }
+    },
+    "Every edit updates Info and XMP together." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogni modifica aggiorna insieme Info e XMP."
+          }
+        }
+      }
+    },
+    "Expired on " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto il "
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esporta"
+          }
+        }
+      }
+    },
+    "Export Content" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esporta contenuto"
+          }
+        }
+      }
+    },
+    "Export Failed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esportazione non riuscita"
+          }
+        }
+      }
+    },
+    "Export XMP…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esporta XMP…"
+          }
+        }
+      }
+    },
+    "Export as JSON…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esporta in JSON…"
+          }
+        }
+      }
+    },
+    "Extended Attributes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attributi estesi"
+          }
+        }
+      }
+    },
+    "Extended usage" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uso esteso"
+          }
+        }
+      }
+    },
+    "Extract PDF…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estrai PDF…"
+          }
+        }
+      }
+    },
+    "Extraction Failed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estrazione non riuscita"
+          }
+        }
+      }
+    },
+    "Extract…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estrai…"
+          }
+        }
+      }
+    },
+    "Fewer Details" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meno dettagli"
+          }
+        }
+      }
+    },
+    "Field" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campo"
+          }
+        }
+      }
+    },
+    "Fields Waiting for a Signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campi in attesa di firma"
+          }
+        }
+      }
+    },
+    "File Creation Date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creazione file"
+          }
+        }
+      }
+    },
+    "File Extension" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estensione"
+          }
+        }
+      }
+    },
+    "File Lock" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blocco"
+          }
+        }
+      }
+    },
+    "File Modification Date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica file"
+          }
+        }
+      }
+    },
+    "File attributes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attributi del file"
+          }
+        }
+      }
+    },
+    "File created" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creazione del file"
+          }
+        }
+      }
+    },
+    "File modified" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica del file"
+          }
+        }
+      }
+    },
+    "File on Disk" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File su disco"
+          }
+        }
+      }
+    },
+    "Fill in forms" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compilare moduli"
+          }
+        }
+      }
+    },
+    "Filter by number or type" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtra per numero o tipo"
+          }
+        }
+      }
+    },
+    "Finder" : {
+      "shouldTranslate" : false
+    },
+    "Finder tags and comment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tag e commento del Finder"
+          }
+        }
+      }
+    },
+    "Finder will keep showing the previous one." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il Finder continuerà a mostrare quella precedente."
+          }
+        }
+      }
+    },
+    "First number" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Primo numero"
+          }
+        }
+      }
+    },
+    "First page shown" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina iniziale"
+          }
+        }
+      }
+    },
+    "Fit the window to the first page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adatta la finestra alla prima pagina"
+          }
+        }
+      }
+    },
+    "Fix" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correggi"
+          }
+        }
+      }
+    },
+    "Flip Upside Down" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capovolgi"
+          }
+        }
+      }
+    },
+    "Flip on long edge" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lato lungo"
+          }
+        }
+      }
+    },
+    "Flip on short edge" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lato corto"
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cartella"
+          }
+        }
+      }
+    },
+    "Fonts" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Font"
+          }
+        }
+      }
+    },
+    "Fonts not embedded" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Font non incorporati"
+          }
+        }
+      }
+    },
+    "For experts. A mistake here can make the document unreadable." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per esperti: un errore qui può rendere illeggibile il documento."
+          }
+        }
+      }
+    },
+    "Form fields" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campi modulo"
+          }
+        }
+      }
+    },
+    "Format" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formato"
+          }
+        }
+      }
+    },
+    "From page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da pagina"
+          }
+        }
+      }
+    },
+    "Full Cleanup" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulizia completa"
+          }
+        }
+      }
+    },
+    "Full name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome e cognome"
+          }
+        }
+      }
+    },
+    "Full screen" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schermo intero"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generali"
+          }
+        }
+      }
+    },
+    "Generate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genera"
+          }
+        }
+      }
+    },
+    "Generate New" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genera nuovi"
+          }
+        }
+      }
+    },
+    "Generate a strong password" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genera una password robusta"
+          }
+        }
+      }
+    },
+    "Go" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vai"
+          }
+        }
+      }
+    },
+    "Hash" : {
+      "shouldTranslate" : false
+    },
+    "Height" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altezza"
+          }
+        }
+      }
+    },
+    "Hidden in the Document" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nascosto nel documento"
+          }
+        }
+      }
+    },
+    "Hide extension" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nascondi estensione"
+          }
+        }
+      }
+    },
+    "Hide the menu bar" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nascondi la barra dei menu"
+          }
+        }
+      }
+    },
+    "Hide the toolbar" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nascondi la barra degli strumenti"
+          }
+        }
+      }
+    },
+    "Hide window controls" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nascondi i controlli della finestra"
+          }
+        }
+      }
+    },
+    "I am the author of this document" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sono l'autore del documento"
+          }
+        }
+      }
+    },
+    "Identifier" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identificativo"
+          }
+        }
+      }
+    },
+    "Identity" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identità"
+          }
+        }
+      }
+    },
+    "If required" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se richiesto"
+          }
+        }
+      }
+    },
+    "If you close now, your changes will be lost." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se chiudi adesso le modifiche andranno perse."
+          }
+        }
+      }
+    },
+    "If you forget the password, the content cannot be recovered." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se dimentichi la password il contenuto non è recuperabile."
+          }
+        }
+      }
+    },
+    "If you quit now, your changes will be lost." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se esci adesso le modifiche andranno perse."
+          }
+        }
+      }
+    },
+    "Image or handwritten signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immagine o firma autografa"
+          }
+        }
+      }
+    },
+    "Images" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immagini"
+          }
+        }
+      }
+    },
+    "Import Failed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importazione non riuscita"
+          }
+        }
+      }
+    },
+    "Import Metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa metadati"
+          }
+        }
+      }
+    },
+    "Import Metadata…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa metadati…"
+          }
+        }
+      }
+    },
+    "Import XMP" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa XMP"
+          }
+        }
+      }
+    },
+    "Import from PDF or XMP…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa da PDF o XMP…"
+          }
+        }
+      }
+    },
+    "In Comments" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nei commenti"
+          }
+        }
+      }
+    },
+    "In a new file" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In un nuovo file"
+          }
+        }
+      }
+    },
+    "In this file" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In questo file"
+          }
+        }
+      }
+    },
+    "Info" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informazioni"
+          }
+        }
+      }
+    },
+    "Info and XMP hold different dates. Info values are shown here." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info e XMP hanno date diverse. Qui vedi quelle di Info."
+          }
+        }
+      }
+    },
+    "Info and XMP hold different values" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info e XMP riportano valori diversi"
+          }
+        }
+      }
+    },
+    "Info dictionary" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dizionario Info"
+          }
+        }
+      }
+    },
+    "Inherit zoom" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom ereditato"
+          }
+        }
+      }
+    },
+    "Inspect" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esamina"
+          }
+        }
+      }
+    },
+    "Instance ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID istanza"
+          }
+        }
+      }
+    },
+    "Intact, authority unconfirmed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Integra, autorità da confermare"
+          }
+        }
+      }
+    },
+    "Intact, certificate expired" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Integra, certificato scaduto"
+          }
+        }
+      }
+    },
+    "Intact, identity not certified" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Integra, identità non certificata"
+          }
+        }
+      }
+    },
+    "Internal objects" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggetti interni"
+          }
+        }
+      }
+    },
+    "Invalid signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma non valida"
+          }
+        }
+      }
+    },
+    "Invalid: %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non valida: %@"
+          }
+        }
+      }
+    },
+    "Issued by" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emesso da"
+          }
+        }
+      }
+    },
+    "Issued by %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emesso da %@"
+          }
+        }
+      }
+    },
+    "Issuer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emittente"
+          }
+        }
+      }
+    },
+    "Issuer not available" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emittente non disponibile"
+          }
+        }
+      }
+    },
+    "It proves the document was not altered, but it does not carry the legal weight of a qualified signature. For that you need an accredited provider." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garantisce che il documento non venga alterato, ma non ha il valore legale di una firma qualificata: per quella serve un prestatore accreditato."
+          }
+        }
+      }
+    },
+    "It remains your own claim. Only a timestamp counts as proof." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resta una tua dichiarazione: fa fede solo la marca temporale."
+          }
+        }
+      }
+    },
+    "Item" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elemento"
+          }
+        }
+      }
+    },
+    "Keep the file modification date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conserva la data di modifica del file"
+          }
+        }
+      }
+    },
+    "Kept" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conservate"
+          }
+        }
+      }
+    },
+    "Key" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiave"
+          }
+        }
+      }
+    },
+    "Key usage" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uso"
+          }
+        }
+      }
+    },
+    "Keywords" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parole chiave"
+          }
+        }
+      }
+    },
+    "Label" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etichetta"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lingua"
+          }
+        }
+      }
+    },
+    "Language and Version" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lingua e versione"
+          }
+        }
+      }
+    },
+    "Last Page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultima"
+          }
+        }
+      }
+    },
+    "Last modified" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultima modifica"
+          }
+        }
+      }
+    },
+    "Last opened" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultima apertura"
+          }
+        }
+      }
+    },
+    "Layers" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Livelli"
+          }
+        }
+      }
+    },
+    "Layout" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disposizione"
+          }
+        }
+      }
+    },
+    "Leave as is" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lascia com'è"
+          }
+        }
+      }
+    },
+    "Left" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A sinistra"
+          }
+        }
+      }
+    },
+    "Left to right" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da sinistra a destra"
+          }
+        }
+      }
+    },
+    "Let the reader decide" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decide il lettore"
+          }
+        }
+      }
+    },
+    "Library that generated the PDF" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Libreria che ha generato il PDF"
+          }
+        }
+      }
+    },
+    "Location" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luogo"
+          }
+        }
+      }
+    },
+    "Locked" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloccato"
+          }
+        }
+      }
+    },
+    "Long-term validity" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Validità a lungo termine"
+          }
+        }
+      }
+    },
+    "Looking for certificates…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerco i certificati…"
+          }
+        }
+      }
+    },
+    "MIME type" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo MIME"
+          }
+        }
+      }
+    },
+    "Managed by macOS" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestita da macOS"
+          }
+        }
+      }
+    },
+    "Media" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supporto"
+          }
+        }
+      }
+    },
+    "Metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metadati"
+          }
+        }
+      }
+    },
+    "Metadata Encryption" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifratura metadati"
+          }
+        }
+      }
+    },
+    "Metadata disagrees" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metadati in disaccordo"
+          }
+        }
+      }
+    },
+    "Method" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metodo"
+          }
+        }
+      }
+    },
+    "Modified" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica"
+          }
+        }
+      }
+    },
+    "Modify content" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modificare il contenuto"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome"
+          }
+        }
+      }
+    },
+    "Name. Separate several authors with “;”" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome; separa più autori con «;»"
+          }
+        }
+      }
+    },
+    "Named destination" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Destinazione con nome"
+          }
+        }
+      }
+    },
+    "Namespace" : {
+      "shouldTranslate" : false
+    },
+    "New Certificate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuovo certificato"
+          }
+        }
+      }
+    },
+    "New Field" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuovo campo"
+          }
+        }
+      }
+    },
+    "New Identifier" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuovo identificativo"
+          }
+        }
+      }
+    },
+    "New Range" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuovo intervallo"
+          }
+        }
+      }
+    },
+    "Next Page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina successiva"
+          }
+        }
+      }
+    },
+    "No" : {
+      "shouldTranslate" : false
+    },
+    "No Attachments" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun allegato"
+          }
+        }
+      }
+    },
+    "No Signatures" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna firma"
+          }
+        }
+      }
+    },
+    "No Time Zone" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senza fuso"
+          }
+        }
+      }
+    },
+    "No XMP Packet" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun pacchetto XMP"
+          }
+        }
+      }
+    },
+    "No author set" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun autore indicato"
+          }
+        }
+      }
+    },
+    "No certificates found. Create one or open a .p12 file." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun certificato trovato. Creane uno o apri un file .p12."
+          }
+        }
+      }
+    },
+    "No comment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun commento"
+          }
+        }
+      }
+    },
+    "No modern metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metadati moderni assenti"
+          }
+        }
+      }
+    },
+    "No relevant differences" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna differenza rilevante"
+          }
+        }
+      }
+    },
+    "No restrictions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun vincolo"
+          }
+        }
+      }
+    },
+    "No title" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manca il titolo"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assente"
+          }
+        }
+      }
+    },
+    "Not embedded" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non incorporato"
+          }
+        }
+      }
+    },
+    "Not protected" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non protetto"
+          }
+        }
+      }
+    },
+    "Not revoked (%@)" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non revocato (%@)"
+          }
+        }
+      }
+    },
+    "Not set" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non indicato"
+          }
+        }
+      }
+    },
+    "Nothing to remove" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niente da rimuovere"
+          }
+        }
+      }
+    },
+    "Now" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adesso"
+          }
+        }
+      }
+    },
+    "Numbering" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numerazione"
+          }
+        }
+      }
+    },
+    "Numbering Shown by Readers" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numerazione mostrata dai lettori"
+          }
+        }
+      }
+    },
+    "Object %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggetto %lld"
+          }
+        }
+      }
+    },
+    "On next save" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Al prossimo salvataggio"
+          }
+        }
+      }
+    },
+    "One document has unsaved changes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un documento ha modifiche non salvate"
+          }
+        }
+      }
+    },
+    "Open" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri"
+          }
+        }
+      }
+    },
+    "Open .p12…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri .p12…"
+          }
+        }
+      }
+    },
+    "Open Action" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azione di apertura"
+          }
+        }
+      }
+    },
+    "Open Recent" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri recenti"
+          }
+        }
+      }
+    },
+    "Opened as a user, with the limits listed below." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperto come utente, con le limitazioni indicate sotto."
+          }
+        }
+      }
+    },
+    "Opened with owner rights." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperto con i diritti del proprietario."
+          }
+        }
+      }
+    },
+    "Opening and Identity" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apertura e identità"
+          }
+        }
+      }
+    },
+    "Opening options" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opzioni di apertura"
+          }
+        }
+      }
+    },
+    "Open…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri…"
+          }
+        }
+      }
+    },
+    "Operation Failed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operazione non riuscita"
+          }
+        }
+      }
+    },
+    "Optimized for web" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ottimizzato per il web"
+          }
+        }
+      }
+    },
+    "Optional" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Facoltativa"
+          }
+        }
+      }
+    },
+    "Organization" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organizzazione"
+          }
+        }
+      }
+    },
+    "Origin" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Origine"
+          }
+        }
+      }
+    },
+    "Original ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID originale"
+          }
+        }
+      }
+    },
+    "Original version" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versione originale"
+          }
+        }
+      }
+    },
+    "Other" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altri"
+          }
+        }
+      }
+    },
+    "Outdated %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ superato"
+          }
+        }
+      }
+    },
+    "Outdated encryption" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifratura superata"
+          }
+        }
+      }
+    },
+    "Overview" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panoramica"
+          }
+        }
+      }
+    },
+    "Owner" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proprietario"
+          }
+        }
+      }
+    },
+    "Owner password" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password del proprietario"
+          }
+        }
+      }
+    },
+    "P-256 elliptic curve" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Curva ellittica P-256"
+          }
+        }
+      }
+    },
+    "P7M envelope" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busta P7M"
+          }
+        }
+      }
+    },
+    "P7M envelope · " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busta P7M · "
+          }
+        }
+      }
+    },
+    "PDF Inspector" : {
+      "shouldTranslate" : false
+    },
+    "PDF objects" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggetti PDF"
+          }
+        }
+      }
+    },
+    "PDF opened from a P7M envelope" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF aperto da una busta P7M"
+          }
+        }
+      }
+    },
+    "PDF producer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Produttore PDF"
+          }
+        }
+      }
+    },
+    "PDF version" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versione PDF"
+          }
+        }
+      }
+    },
+    "Page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina"
+          }
+        }
+      }
+    },
+    "Page %lld of %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina %lld di %lld"
+          }
+        }
+      }
+    },
+    "Page geometry" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geometria pagine"
+          }
+        }
+      }
+    },
+    "Page numbering" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numerazione pagine"
+          }
+        }
+      }
+    },
+    "Pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagine"
+          }
+        }
+      }
+    },
+    "Parameters" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parametri"
+          }
+        }
+      }
+    },
+    "Password" : {
+      "shouldTranslate" : false
+    },
+    "Password to open" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password per aprire"
+          }
+        }
+      }
+    },
+    "Permanent ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID permanente"
+          }
+        }
+      }
+    },
+    "Permissions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permessi"
+          }
+        }
+      }
+    },
+    "Photos with hidden data" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto con dati nascosti"
+          }
+        }
+      }
+    },
+    "Pick the paper tray by page size" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli il cassetto in base al formato"
+          }
+        }
+      }
+    },
+    "Policies" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Politiche"
+          }
+        }
+      }
+    },
+    "Prefix" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prefisso"
+          }
+        }
+      }
+    },
+    "Present" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presente"
+          }
+        }
+      }
+    },
+    "Preview" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anteprima"
+          }
+        }
+      }
+    },
+    "Previous Page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina precedente"
+          }
+        }
+      }
+    },
+    "Previous versions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versioni precedenti"
+          }
+        }
+      }
+    },
+    "Previous versions are recoverable" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versioni precedenti recuperabili"
+          }
+        }
+      }
+    },
+    "Print" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stampare"
+          }
+        }
+      }
+    },
+    "Print in high quality" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stampare in alta qualità"
+          }
+        }
+      }
+    },
+    "Printing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stampa"
+          }
+        }
+      }
+    },
+    "Properties" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proprietà"
+          }
+        }
+      }
+    },
+    "Protect with a password" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proteggi con password"
+          }
+        }
+      }
+    },
+    "Protected with %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protetto con %@"
+          }
+        }
+      }
+    },
+    "Protection" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protezione"
+          }
+        }
+      }
+    },
+    "Qualified seal" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sigillo qualificato"
+          }
+        }
+      }
+    },
+    "Quarantine" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quarantena"
+          }
+        }
+      }
+    },
+    "Quit Without Saving" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esci senza salvare"
+          }
+        }
+      }
+    },
+    "Read and acknowledged" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presa visione"
+          }
+        }
+      }
+    },
+    "Read with assistive technology" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leggere con tecnologie assistive"
+          }
+        }
+      }
+    },
+    "Reading direction" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direzione di lettura"
+          }
+        }
+      }
+    },
+    "Rearrange pages" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riordinare le pagine"
+          }
+        }
+      }
+    },
+    "Reason" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motivo"
+          }
+        }
+      }
+    },
+    "Redo " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripeti "
+          }
+        }
+      }
+    },
+    "Relationship" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relazione"
+          }
+        }
+      }
+    },
+    "Relaunch Now" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riapri ora"
+          }
+        }
+      }
+    },
+    "Relaunch to switch language" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riapri per cambiare lingua"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi"
+          }
+        }
+      }
+    },
+    "Remove %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi %@"
+          }
+        }
+      }
+    },
+    "Remove All" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi tutte"
+          }
+        }
+      }
+    },
+    "Remove All Metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi tutti i metadati"
+          }
+        }
+      }
+    },
+    "Remove All Signatures?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovere tutte le firme?"
+          }
+        }
+      }
+    },
+    "Remove All Signatures…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi tutte le firme…"
+          }
+        }
+      }
+    },
+    "Remove Field" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi campo"
+          }
+        }
+      }
+    },
+    "Remove Last Signature…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi ultima firma…"
+          }
+        }
+      }
+    },
+    "Remove Metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi metadati"
+          }
+        }
+      }
+    },
+    "Remove Range" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi intervallo"
+          }
+        }
+      }
+    },
+    "Remove Signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi firma"
+          }
+        }
+      }
+    },
+    "Remove Signatures and Save" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi le firme e salva"
+          }
+        }
+      }
+    },
+    "Remove protection" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi la protezione"
+          }
+        }
+      }
+    },
+    "Remove the Last Signature?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovere l'ultima firma?"
+          }
+        }
+      }
+    },
+    "Removed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimossa"
+          }
+        }
+      }
+    },
+    "Rename Failed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile rinominare"
+          }
+        }
+      }
+    },
+    "Rendition class" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Classe di resa"
+          }
+        }
+      }
+    },
+    "Repair" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripara"
+          }
+        }
+      }
+    },
+    "Replace" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sostituisci"
+          }
+        }
+      }
+    },
+    "Revert" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina"
+          }
+        }
+      }
+    },
+    "Revert All" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina tutto"
+          }
+        }
+      }
+    },
+    "Revert Object %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina oggetto %lld"
+          }
+        }
+      }
+    },
+    "Revision %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisione %lld"
+          }
+        }
+      }
+    },
+    "Revisions" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisioni"
+          }
+        }
+      }
+    },
+    "Revoked" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revocato"
+          }
+        }
+      }
+    },
+    "Right" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A destra"
+          }
+        }
+      }
+    },
+    "Right to left" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da destra a sinistra"
+          }
+        }
+      }
+    },
+    "Rotate" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruota"
+          }
+        }
+      }
+    },
+    "Rotate Left" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruota a sinistra"
+          }
+        }
+      }
+    },
+    "Rotate Right" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruota a destra"
+          }
+        }
+      }
+    },
+    "Rotation" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotazione"
+          }
+        }
+      }
+    },
+    "Same as macOS" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come macOS"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva"
+          }
+        }
+      }
+    },
+    "Save Anyway" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva comunque"
+          }
+        }
+      }
+    },
+    "Save Failed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvataggio non riuscito"
+          }
+        }
+      }
+    },
+    "Save a Copy…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva una copia…"
+          }
+        }
+      }
+    },
+    "Save method" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo di salvataggio"
+          }
+        }
+      }
+    },
+    "Saved" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvato"
+          }
+        }
+      }
+    },
+    "Saving" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvataggio"
+          }
+        }
+      }
+    },
+    "Saving…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvataggio…"
+          }
+        }
+      }
+    },
+    "Scaling" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scala"
+          }
+        }
+      }
+    },
+    "Sealed by a timestamp" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiusa da una marca temporale"
+          }
+        }
+      }
+    },
+    "Search metadata" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca nei metadati"
+          }
+        }
+      }
+    },
+    "Search properties" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca proprietà"
+          }
+        }
+      }
+    },
+    "Section" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sezione"
+          }
+        }
+      }
+    },
+    "Secure device" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dispositivo sicuro"
+          }
+        }
+      }
+    },
+    "Select All" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleziona tutto"
+          }
+        }
+      }
+    },
+    "Self-signed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autofirmato"
+          }
+        }
+      }
+    },
+    "Serial number" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numero di serie"
+          }
+        }
+      }
+    },
+    "Server" : {
+      "shouldTranslate" : false
+    },
+    "Set" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imposta"
+          }
+        }
+      }
+    },
+    "Set All" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imposta tutte"
+          }
+        }
+      }
+    },
+    "Set All Dates" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imposta tutte le date"
+          }
+        }
+      }
+    },
+    "Set every date at once" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imposta tutte le date in un colpo solo"
+          }
+        }
+      }
+    },
+    "Share the saved file" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Condividi il file salvato"
+          }
+        }
+      }
+    },
+    "Shift" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sposta"
+          }
+        }
+      }
+    },
+    "Shift By…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sposta di…"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra nel Finder"
+          }
+        }
+      }
+    },
+    "Show on the page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra sulla pagina"
+          }
+        }
+      }
+    },
+    "Show or hide the preview" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra o nascondi l'anteprima"
+          }
+        }
+      }
+    },
+    "Show the date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra la data"
+          }
+        }
+      }
+    },
+    "Show the title instead of the file name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra il titolo invece del nome del file"
+          }
+        }
+      }
+    },
+    "Sign" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma"
+          }
+        }
+      }
+    },
+    "Sign Digitally…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma digitalmente…"
+          }
+        }
+      }
+    },
+    "Sign Here…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma qui…"
+          }
+        }
+      }
+    },
+    "Sign and Save…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma e salva…"
+          }
+        }
+      }
+    },
+    "Sign digitally" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma digitalmente"
+          }
+        }
+      }
+    },
+    "Sign with a certificate from your keychain, a smart card or a .p12 file. If you do not have one, you can create it here." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma con un certificato del portachiavi, una smart card o un file .p12. Se non ne hai uno, puoi crearlo qui."
+          }
+        }
+      }
+    },
+    "Signature (P7S)…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma (P7S)…"
+          }
+        }
+      }
+    },
+    "Signature by %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma di %@"
+          }
+        }
+      }
+    },
+    "Signature field" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campo firma"
+          }
+        }
+      }
+    },
+    "Signature removed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma rimossa"
+          }
+        }
+      }
+    },
+    "Signatures" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firme"
+          }
+        }
+      }
+    },
+    "Signatures Will Be Removed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le firme verranno rimosse"
+          }
+        }
+      }
+    },
+    "Signatures removed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firme rimosse"
+          }
+        }
+      }
+    },
+    "Signed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firmato"
+          }
+        }
+      }
+    },
+    "Signed PDF" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF firmato"
+          }
+        }
+      }
+    },
+    "Signed Version (PDF)…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versione firmata (PDF)…"
+          }
+        }
+      }
+    },
+    "Signed by %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firmata da %@"
+          }
+        }
+      }
+    },
+    "Signed with" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firmato con"
+          }
+        }
+      }
+    },
+    "Signer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chi firma"
+          }
+        }
+      }
+    },
+    "Signing Failed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma non riuscita"
+          }
+        }
+      }
+    },
+    "Signing…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma in corso…"
+          }
+        }
+      }
+    },
+    "Single page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina singola"
+          }
+        }
+      }
+    },
+    "Single-sided" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo fronte"
+          }
+        }
+      }
+    },
+    "Size" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dimensione"
+          }
+        }
+      }
+    },
+    "Some pending changes would remove the existing signatures. Save or undo them before continuing." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ci sono modifiche in sospeso che rimuoverebbero le firme esistenti. Salvale o annullale prima di continuare."
+          }
+        }
+      }
+    },
+    "Spotlight comment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commento Spotlight"
+          }
+        }
+      }
+    },
+    "Statement" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dichiarazione"
+          }
+        }
+      }
+    },
+    "Store in keychain" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conserva nel portachiavi"
+          }
+        }
+      }
+    },
+    "Strengthen" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rafforza"
+          }
+        }
+      }
+    },
+    "Structure" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Struttura"
+          }
+        }
+      }
+    },
+    "Structure needs review" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Struttura da verificare"
+          }
+        }
+      }
+    },
+    "Tags" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tag"
+          }
+        }
+      }
+    },
+    "Tax code" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codice fiscale"
+          }
+        }
+      }
+    },
+    "The Document Could Not Be Opened" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile aprire il documento"
+          }
+        }
+      }
+    },
+    "The File Changed on Disk" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file è cambiato sul disco"
+          }
+        }
+      }
+    },
+    "The author certified this PDF and allowed no changes. Saving will break the certification." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'autore ha certificato il PDF vietando qualsiasi modifica. Salvando, la certificazione risulterà violata."
+          }
+        }
+      }
+    },
+    "The certificate is self-signed. No authority vouches for its owner." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il certificato è autofirmato: nessuna autorità ne garantisce il titolare."
+          }
+        }
+      }
+    },
+    "The certificate stays in memory only while the app is open." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il certificato resta in memoria solo finché l'app è aperta."
+          }
+        }
+      }
+    },
+    "The certificate was not valid at signing time." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il certificato non era valido al momento della firma."
+          }
+        }
+      }
+    },
+    "The content does not match what was signed." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il contenuto non corrisponde a quello firmato."
+          }
+        }
+      }
+    },
+    "The document contains actions that open files or apps." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il documento contiene azioni che aprono file o applicazioni."
+          }
+        }
+      }
+    },
+    "The document is intact and macOS verified the identity." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documento integro e identità verificata da macOS."
+          }
+        }
+      }
+    },
+    "The document is not loaded." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documento non caricato."
+          }
+        }
+      }
+    },
+    "The document is rewritten without signatures or their visible stamps. This cannot be undone." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il documento viene riscritto senza firme né riquadri visibili. L'operazione non si può annullare."
+          }
+        }
+      }
+    },
+    "The file goes back to how it was before %@ signed it. Everything added afterwards is deleted." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file torna com'era prima della firma di %@. Tutto ciò che è stato aggiunto dopo viene eliminato."
+          }
+        }
+      }
+    },
+    "The file holds a single version. No past changes can be recovered." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file contiene una sola versione: nessuna modifica passata è recuperabile."
+          }
+        }
+      }
+    },
+    "The file still holds %lld past revisions." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file conserva %lld revisioni passate."
+          }
+        }
+      }
+    },
+    "The file still holds a past revision." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file conserva una revisione passata."
+          }
+        }
+      }
+    },
+    "The file will be rewritten. Previous values will not be recoverable." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file verrà riscritto: i valori precedenti non saranno recuperabili."
+          }
+        }
+      }
+    },
+    "The integrity check failed. The original file was not touched." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controllo di integrità non superato: il file originale non è stato toccato."
+          }
+        }
+      }
+    },
+    "The internal index was broken. Save a copy to get a healthy file." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'indice interno era rotto. Salvando una copia ne ottieni una sana."
+          }
+        }
+      }
+    },
+    "The packet contains invalid XML." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il pacchetto contiene XML non valido."
+          }
+        }
+      }
+    },
+    "The permanent ID is needed to decrypt this file." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'ID permanente serve a decifrare il file."
+          }
+        }
+      }
+    },
+    "The signature by %@ no longer matches the content." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La firma di %@ non corrisponde più al contenuto."
+          }
+        }
+      }
+    },
+    "The signature does not protect the whole content. This may be tampering." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La firma non protegge l'intero contenuto: potrebbe essere una manomissione."
+          }
+        }
+      }
+    },
+    "The signature will fill the field “%@”." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La firma riempirà il campo «%@»."
+          }
+        }
+      }
+    },
+    "The signature will not appear on the pages." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La firma non apparirà sulle pagine."
+          }
+        }
+      }
+    },
+    "The signed version is intact, but the pages were changed afterwards." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La versione firmata è intatta, ma le pagine sono state modificate in seguito."
+          }
+        }
+      }
+    },
+    "The timestamp server address is not valid." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'indirizzo del server di marcatura non è valido."
+          }
+        }
+      }
+    },
+    "These are cryptographically protected. Changing them would invalidate the signature." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sono protette dalla crittografia: cambiarle renderebbe la firma non valida."
+          }
+        }
+      }
+    },
+    "These changes require rewriting the file, and a signature cannot survive that. To keep the signed original, use “Save a Copy”." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Queste modifiche richiedono di riscrivere il file e una firma non può sopravvivere. Per tenere l'originale firmato usa «Salva una copia»."
+          }
+        }
+      }
+    },
+    "This Mac’s Time Zone" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fuso di questo Mac"
+          }
+        }
+      }
+    },
+    "This certificate is not meant for signing documents." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo certificato non è pensato per firmare documenti."
+          }
+        }
+      }
+    },
+    "This document is signed. Any internal cleanup removes the signatures." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il documento è firmato: qualsiasi pulizia interna rimuove le firme."
+          }
+        }
+      }
+    },
+    "This document only has an Info dictionary." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il documento ha solo il dizionario Info."
+          }
+        }
+      }
+    },
+    "This signature was not made with this certificate." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La firma non è stata prodotta da questo certificato."
+          }
+        }
+      }
+    },
+    "This value is not valid for the chosen type and will not be saved" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valore non valido per il tipo scelto: non verrà salvato"
+          }
+        }
+      }
+    },
+    "Thumbnails" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miniature"
+          }
+        }
+      }
+    },
+    "Timestamp" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marca temporale"
+          }
+        }
+      }
+    },
+    "Timestamp applied" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marca applicata"
+          }
+        }
+      }
+    },
+    "Timestamp server" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server di marcatura"
+          }
+        }
+      }
+    },
+    "Timestamping…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marcatura temporale…"
+          }
+        }
+      }
+    },
+    "Title" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titolo"
+          }
+        }
+      }
+    },
+    "Title, author and other Info fields" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titolo, autore e altri campi Info"
+          }
+        }
+      }
+    },
+    "Trapping" : {
+      "shouldTranslate" : false
+    },
+    "Tree" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Albero"
+          }
+        }
+      }
+    },
+    "Tries to launch programs" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prova ad avviare programmi"
+          }
+        }
+      }
+    },
+    "Trim" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rifilo"
+          }
+        }
+      }
+    },
+    "Trust" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiducia"
+          }
+        }
+      }
+    },
+    "Two columns, odd pages left" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Due colonne, dispari a sinistra"
+          }
+        }
+      }
+    },
+    "Two columns, odd pages right" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Due colonne, dispari a destra"
+          }
+        }
+      }
+    },
+    "Two pages, odd pages left" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Due pagine, dispari a sinistra"
+          }
+        }
+      }
+    },
+    "Two pages, odd pages right" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Due pagine, dispari a destra"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo"
+          }
+        }
+      }
+    },
+    "UTC" : {
+      "shouldTranslate" : false
+    },
+    "Undo " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla "
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sconosciuto"
+          }
+        }
+      }
+    },
+    "Unknown app" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App sconosciuta"
+          }
+        }
+      }
+    },
+    "Unknown signer" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firmatario sconosciuto"
+          }
+        }
+      }
+    },
+    "Unlock" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sblocca"
+          }
+        }
+      }
+    },
+    "Unreadable XMP" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XMP illeggibile"
+          }
+        }
+      }
+    },
+    "Update the PDF modification date" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiorna la data di modifica del PDF"
+          }
+        }
+      }
+    },
+    "Use" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa"
+          }
+        }
+      }
+    },
+    "Use Name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa il nome"
+          }
+        }
+      }
+    },
+    "User" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utente"
+          }
+        }
+      }
+    },
+    "Valid" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valida"
+          }
+        }
+      }
+    },
+    "Valid for %lld %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valido %lld %@"
+          }
+        }
+      }
+    },
+    "Valid from" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valido dal"
+          }
+        }
+      }
+    },
+    "Valid until" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valido fino al"
+          }
+        }
+      }
+    },
+    "Valid until " : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valido fino al "
+          }
+        }
+      }
+    },
+    "Validation added" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Validazione aggiunta"
+          }
+        }
+      }
+    },
+    "Value" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valore"
+          }
+        }
+      }
+    },
+    "Verify Online" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifica online"
+          }
+        }
+      }
+    },
+    "Verify Signatures" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifica firme"
+          }
+        }
+      }
+    },
+    "Verifying…" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifica in corso…"
+          }
+        }
+      }
+    },
+    "Version ID" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID di questa versione"
+          }
+        }
+      }
+    },
+    "View" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vedi"
+          }
+        }
+      }
+    },
+    "Web links" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link web"
+          }
+        }
+      }
+    },
+    "Welcome to PDF Inspector" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benvenuto in PDF Inspector"
+          }
+        }
+      }
+    },
+    "What Non-Owners Can Do" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cosa può fare chi non è proprietario"
+          }
+        }
+      }
+    },
+    "What it is about" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Di cosa parla"
+          }
+        }
+      }
+    },
+    "When" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando"
+          }
+        }
+      }
+    },
+    "When Opened" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All'apertura"
+          }
+        }
+      }
+    },
+    "When off, search engines can still read the XMP title and author." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se disattivata, titolo e autore XMP restano leggibili dai motori di ricerca."
+          }
+        }
+      }
+    },
+    "When off, the file contains exactly what you see." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se disattivato, il file contiene esattamente ciò che vedi."
+          }
+        }
+      }
+    },
+    "Where From" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provenienza"
+          }
+        }
+      }
+    },
+    "Which value is right?" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quale valore è giusto?"
+          }
+        }
+      }
+    },
+    "Who and When" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chi e quando"
+          }
+        }
+      }
+    },
+    "Whole page" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina intera"
+          }
+        }
+      }
+    },
+    "Width" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Larghezza"
+          }
+        }
+      }
+    },
+    "Without a password to open, anyone can read the file. Permissions are only a request to PDF readers." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senza password di apertura chiunque può leggere il file: i permessi sono solo una richiesta ai lettori."
+          }
+        }
+      }
+    },
+    "Worth Knowing" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da sapere"
+          }
+        }
+      }
+    },
+    "Wrong password. Try again." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Password errata, riprova."
+          }
+        }
+      }
+    },
+    "X" : {
+      "shouldTranslate" : false
+    },
+    "XML" : {
+      "shouldTranslate" : false
+    },
+    "XMP" : {
+      "shouldTranslate" : false
+    },
+    "XMP holds richer metadata than the Info dictionary, such as rights, history and PDF/A conformance." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XMP contiene metadati più ricchi del dizionario Info: diritti, cronologia, conformità PDF/A."
+          }
+        }
+      }
+    },
+    "XMP is the standard read by Adobe apps and document archives." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XMP è lo standard letto da Finder, Adobe e archivi documentali."
+          }
+        }
+      }
+    },
+    "XMP packet" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pacchetto XMP"
+          }
+        }
+      }
+    },
+    "XMP properties" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proprietà XMP"
+          }
+        }
+      }
+    },
+    "Y" : {
+      "shouldTranslate" : false
+    },
+    "Yes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sì"
+          }
+        }
+      }
+    },
+    "Yes (QSCD)" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sì (QSCD)"
+          }
+        }
+      }
+    },
+    "You can start from the file name." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puoi partire dal nome del file."
+          }
+        }
+      }
+    },
+    "Your Name" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il tuo nome"
+          }
+        }
+      }
+    },
+    "a stream needs a dictionary" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "uno stream richiede un dizionario"
+          }
+        }
+      }
+    },
+    "attachment" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "allegato"
+          }
+        }
+      }
+    },
+    "attested" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "attestata"
+          }
+        }
+      }
+    },
+    "claimed" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dichiarata"
+          }
+        }
+      }
+    },
+    "days" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "giorni"
+          }
+        }
+      }
+    },
+    "eIDAS qualified signature" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firma qualificata eIDAS"
+          }
+        }
+      }
+    },
+    "encryption" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cifratura"
+          }
+        }
+      }
+    },
+    "from %lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "da %lld"
+          }
+        }
+      }
+    },
+    "hours" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ore"
+          }
+        }
+      }
+    },
+    "https://…" : {
+      "shouldTranslate" : false
+    },
+    "macOS remembers where you downloaded a file from and shows it to anyone who receives it." : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS ricorda da dove hai scaricato il file e lo mostra a chiunque lo riceva."
+          }
+        }
+      }
+    },
+    "minutes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "minuti"
+          }
+        }
+      }
+    },
+    "mm" : {
+      "shouldTranslate" : false
+    },
+    "object-%lld" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "oggetto-%lld"
+          }
+        }
+      }
+    },
+    "seconds" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "secondi"
+          }
+        }
+      }
+    },
+    "until %@" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fino al %@"
+          }
+        }
+      }
+    },
+    "weeks" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "settimane"
+          }
+        }
+      }
+    },
+    "year" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "anno"
+          }
+        }
+      }
+    },
+    "years" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "anni"
+          }
+        }
+      }
+    },
+    "“%@” has unsaved changes" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuoi salvare le modifiche a «%@»?"
+          }
+        }
+      }
+    },
+    "“%@” is protected" : {
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«%@» è protetto"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
