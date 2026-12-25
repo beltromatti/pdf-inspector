@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/beltromatti/pdf-inspector/releases/latest"><img src="https://img.shields.io/github/v/release/beltromatti/pdf-inspector?label=download&color=2f6bff" alt="Latest release"></a>
+  <a href="https://github.com/beltromatti/pdf-inspector/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/beltromatti/pdf-inspector/release.yml?label=signed%20build" alt="Release workflow status"></a>
   <img src="https://img.shields.io/badge/macOS-26%2B-111111?logo=apple&logoColor=white" alt="macOS 26 or later">
   <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
   <img src="https://img.shields.io/badge/UI-SwiftUI%20%2B%20Liquid%20Glass-5ac8fa" alt="SwiftUI and Liquid Glass">
@@ -134,7 +135,7 @@ Browse previous versions still stored in the file and extract any of them. Or op
 
 Get the disk image from the [latest release](https://github.com/beltromatti/pdf-inspector/releases/latest) and drag PDF Inspector into Applications. It needs macOS 26 or later.
 
-The app is not notarized yet, so macOS blocks the first launch. Open **System Settings > Privacy & Security** and choose **Open Anyway**. If you would rather not, building it yourself takes one command.
+The app is signed with a Developer ID and notarized by Apple, so it opens without security warnings.
 
 The interface is in English by default. You can switch to Italian in **Settings > Language**.
 
@@ -148,7 +149,7 @@ cd pdf-inspector
 ./build.sh --install
 ```
 
-Leave out `--install` to keep the app in `build/`, or use `--dmg` to pack a disk image. You can also open `PDFInspector.xcodeproj` and press Run.
+Leave out `--install` to keep the app in `build/`, or use `--dmg` to pack a disk image. Local builds are signed ad hoc and run on your own Mac. You can also open `PDFInspector.xcodeproj` and press Run.
 
 ## How it works
 
@@ -174,6 +175,17 @@ They cover editing in both save modes, every supported cipher, signing, tamperin
 | `PDFCORE_CORPUS=list.txt` | Rewrites every PDF in the list and compares pages and text |
 | `PDFCORE_DEMO=1` | Creates the sample documents shown above |
 | `PDFCORE_OUT=folder` | Keeps the files the tests produce |
+
+### Releasing
+
+Set the new version in the Xcode project, then push an annotated tag with the same number. The tag message becomes the release notes.
+
+```sh
+git tag -a v1.0.1 -m "What changed"
+git push origin v1.0.1
+```
+
+The [release workflow](.github/workflows/release.yml) runs the tests, signs the app, has Apple notarize it, checks it the way Gatekeeper does and publishes the disk image. Its credentials live in encrypted GitHub secrets that only version tags can use.
 
 ## Good to know
 

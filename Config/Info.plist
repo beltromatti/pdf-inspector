@@ -16,13 +16,13 @@
 			<key>CFBundleTypeName</key><string>Signed P7M envelope</string>
 			<key>CFBundleTypeRole</key><string>Viewer</string>
 			<key>LSHandlerRank</key><string>Alternate</string>
-			<key>LSItemContentTypes</key><array><string>it.pdfinspector.p7m</string></array>
+			<key>LSItemContentTypes</key><array><string>it.beltrami.pdfinspector.p7m</string></array>
 		</dict>
 	</array>
 	<key>UTImportedTypeDeclarations</key>
 	<array>
 		<dict>
-			<key>UTTypeIdentifier</key><string>it.pdfinspector.p7m</string>
+			<key>UTTypeIdentifier</key><string>it.beltrami.pdfinspector.p7m</string>
 			<key>UTTypeDescription</key><string>Signed P7M envelope</string>
 			<key>UTTypeConformsTo</key><array><string>public.data</string></array>
 			<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>p7m</string></array></dict>
