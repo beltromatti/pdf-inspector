@@ -137,7 +137,7 @@ Browse previous versions still stored in the file and extract any of them. Or op
 
 ## Download
 
-[Download PDF Inspector](https://pdfinspector.noesisai.it/download), open the disk image and drag the app into Applications. Older versions are on the [releases page](https://github.com/beltromatti/pdf-inspector/releases). It needs macOS 26 or later.
+[Download PDF Inspector](https://pdfinspector.noesisai.it/download), open the disk image and drag the app into Applications. It needs macOS 26 or later. Older versions are on the [releases page](https://github.com/beltromatti/pdf-inspector/releases).
 
 The app is signed with a Developer ID and notarized by Apple, so it opens without security warnings.
 
